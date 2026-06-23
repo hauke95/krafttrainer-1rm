@@ -1,0 +1,13 @@
+{
+  "name": "Krafttrainer 1RM Tracker",
+  "short_name": "Krafttrainer",
+  "description": "1RM & Training Tracker für Kraftsport",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1E1E2E",
+  "theme_color": "#1E1E2E",
+  "orientation": "portrait-primary",
+  "lang": "de",
+  "categories": ["health", "fitness", "sports"],
+  "icons": []
+}
